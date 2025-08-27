@@ -1,0 +1,38 @@
+.profile-bg {
+  background: linear-gradient(to right, #f7fafc, #eef2ff);
+  min-height: 100vh;
+  padding-top: 60px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.profile-card {
+  border-radius: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.profile-heading {
+  font-weight: 700;
+  color: var(--dark-text);
+}
+
+.profile-label {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.profile-value {
+  color: #475569;
+  margin-left: 4px;
+}
+
+.profile-section {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .profile-value {
+    display: block;
+    margin-left: 0;
+  }
+}

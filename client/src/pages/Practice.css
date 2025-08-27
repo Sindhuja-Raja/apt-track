@@ -1,0 +1,211 @@
+/* -------------------------- */
+/* Background + Card Wrapper  */
+/* -------------------------- */
+.practice-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+  background:
+    radial-gradient(circle at top left, rgba(99, 102, 241, 0.15), transparent 50%),
+    radial-gradient(circle at bottom right, rgba(16, 185, 129, 0.15), transparent 50%),
+    linear-gradient(135deg, #f9fafb, #eef2ff);
+  animation: gradientShift 20s ease-in-out infinite alternate;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 0%, 100% 100%; }
+  100% { background-position: 20% 20%, 80% 80%; }
+}
+
+.practice-card {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 2rem;
+  border-radius: 22px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(12px);
+  animation: fadeInUp 0.7s ease forwards;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.practice-card h3 {
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.practice-card p {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+/* -------------------------- */
+/* Form Controls              */
+/* -------------------------- */
+.form-group {
+  margin-bottom: 1.8rem;
+  animation: fadeInUp 0.5s ease-in-out;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  display: block;
+  color: #334155;
+  transition: all 0.3s ease-in-out;
+}
+
+.form-select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1.6px solid #cbd5e1;
+  font-size: 0.95rem;
+  background: #f9fafb;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='14' height='10' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23686de0' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 0.65rem auto;
+}
+
+.form-select:focus {
+  border-color: var(--primary-color, #6366f1);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+.form-select:hover {
+  border-color: var(--primary-color, #6366f1);
+}
+
+/* -------------------------- */
+/* Difficulty Options         */
+/* -------------------------- */
+.difficulty-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.difficulty-option {
+  padding: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f8fafc;
+}
+
+.difficulty-option:hover {
+  border-color: var(--primary-color, #6366f1);
+  background: #f0f5ff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(99, 102, 241, 0.15);
+}
+
+.difficulty-option.selected {
+  border-color: var(--primary-color, #6366f1);
+  background: #eef2ff;
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.2);
+}
+
+.difficulty-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.difficulty-label {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.difficulty-check {
+  color: var(--primary-color, #6366f1);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.difficulty-description {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 0.4rem;
+  line-height: 1.4;
+}
+
+/* -------------------------- */
+/* Buttons                    */
+/* -------------------------- */
+.start-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(90deg, #6366f1, #3b82f6);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.start-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 6px 18px rgba(99, 102, 241, 0.35);
+}
+
+.start-btn:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* -------------------------- */
+/* Error Message              */
+/* -------------------------- */
+.error-msg {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  border: 1px solid #fecaca;
+  animation: shake 0.4s ease-in-out;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+/* -------------------------- */
+/* Responsive                 */
+/* -------------------------- */
+@media (max-width: 500px) {
+  .practice-card {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+  .difficulty-option {
+    padding: 0.85rem;
+  }
+}
